@@ -1,0 +1,5 @@
+{
+  "name": "IEEE Event Extraction System",
+  "description": "Automatically extract event information from poster images using OCR and NLP.",
+  "requestFramePermissions": []
+}

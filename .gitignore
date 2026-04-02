@@ -1,0 +1,20 @@
+node_modules/
+dist/
+build/
+
+# Backend
+backend/node_modules/
+backend/uploads/*.png
+backend/uploads/*.jpg
+backend/uploads/*.jpeg
+backend/uploads/*.pdf
+backend/uploads/.gitkeep
+
+backend/ocr-service/venv/
+backend/ocr-service/__pycache__/
+backend/ocr-service/*.pyc
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
